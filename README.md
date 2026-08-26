@@ -1,7 +1,7 @@
 # Ovarian Tumor Detection in Ultrasound with YOLOv8
 
-**Maham Abbas** | mahamabbas463@gmail.com | [LinkedIn/GitHub profile link]
-Biomedical Engineering (B.Sc.) | Full Stack Developer & Researcher, Praxis Enhancement | Applying computational methods to reproductive and women's health imaging
+**Maham Abbas** | mahamabbas463@gmail.com | https://www.linkedin.com/in/maham-abbas-257562200/ 
+Biomedical Engineering (B.Sc.) | Full Stack Developer & Researcher | Healthcare | Machine Learning | Deep Learning | Mental Health Counselling 
 
 Companion project: [breast-ultrasound-tumor-detection-yolov8](https://github.com/mahamabbas112002/breast_ultrasound_tumour_detection_yolov8-)
 
